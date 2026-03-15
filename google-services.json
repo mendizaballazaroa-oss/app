@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "206327028300",
+    "project_id": "app-de-monitoreo-489902",
+    "storage_bucket": "app-de-monitoreo-489902.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206327028300:android:8c6c82869b3a05c6ef32e9",
+        "android_client_info": {
+          "package_name": "com.example.appdemonitoreo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "206327028300-g8v882li1bl87353r2gvgii9nr2047t3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.appdemonitoreo",
+            "certificate_hash": "c90623f5631e6737819ac8a5f1941b448e025bd9"
+          }
+        },
+        {
+          "client_id": "206327028300-a7bdkbu3p5gbmglfhpklgtrdvv7gd7uf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeWQuJOup2Y5TSF66PgOZHhupdUmLJQWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "206327028300-a7bdkbu3p5gbmglfhpklgtrdvv7gd7uf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
